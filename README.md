@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou Jon Melo
+# 👋 Olá, eu sou Jonatha de Souza Melo
 
 💻 Profissional de TI com forte experiência em sistemas corporativos, banco de dados e desenvolvimento backend, atuando diretamente em ambiente de negócio real.
 
