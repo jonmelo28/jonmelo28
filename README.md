@@ -81,8 +81,8 @@ Com foco em gerar valor real para o negócio através da tecnologia.
 
 ## 📫 Contato
 
-* 💼 LinkedIn: (adicione aqui)
-* 📧 Email: (adicione aqui)
+* 💼 LinkedIn: https://www.linkedin.com/in/jonatha-melo
+* 📧 Email: jonmelo28@gmail.com
 
 ---
 
