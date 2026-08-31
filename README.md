@@ -115,6 +115,7 @@ Server ETS Platform
 MySQL
     ↓
 Dashboard / Plataforma Web
+````
 
 ---
 
