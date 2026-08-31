@@ -65,14 +65,56 @@ Meu objetivo é utilizar tecnologia para transformar problemas operacionais em s
 
 ## 🚛 ETS2 / ATS Telemetry Platform
 
-Plataforma desenvolvida para captura e processamento de telemetria do Euro Truck Simulator 2 e American Truck Simulator.
+Plataforma completa de telemetria para Euro Truck Simulator 2 e American Truck Simulator, desenvolvida com arquitetura distribuída entre um agente local e um servidor web.
 
-O projeto utiliza um agente responsável pela leitura dos dados do jogo e comunicação com uma plataforma web para acompanhamento das viagens.
+O objetivo do projeto é capturar dados do jogo em tempo real, processar essas informações e utilizá-las no acompanhamento de viagens, motoristas e campanhas realistas.
 
-**Tecnologias:**
-Node.js • JavaScript • Socket.IO • APIs • MySQL
+### 🧩 Arquitetura
 
-🔗 [Ver projeto](https://github.com/jonmelo28/agent_ets2_platform)
+A plataforma é composta por dois módulos principais:
+
+### 1. Agent ETS2 Platform
+
+Agente executado na máquina do jogador, responsável por:
+
+- Capturar dados da telemetria do ETS2 / ATS
+- Identificar viagens e informações do caminhão
+- Processar eventos da sessão do jogo
+- Enviar informações em tempo real para o servidor
+- Manter comunicação com a plataforma via Socket.IO
+
+🔗 [Ver repositório público](https://github.com/jonmelo28/agent_ets2_platform)
+
+### 2. Server ETS Platform
+
+Backend responsável pelo processamento e gerenciamento das informações recebidas do agente.
+
+Entre suas responsabilidades estão:
+
+- Receber dados de telemetria em tempo real
+- Gerenciar motoristas e viagens
+- Processar início, andamento e finalização de viagens
+- Persistir informações no banco de dados
+- Disponibilizar APIs para consumo pela plataforma web
+- Gerenciar comunicação em tempo real através de Socket.IO
+- Fornecer dados para dashboards e acompanhamento das viagens
+
+🔒 O código do servidor é mantido em repositório privado por conter a lógica principal da aplicação e regras específicas do projeto.
+
+### 🔄 Fluxo simplificado
+
+```text
+ETS2 / ATS
+    ↓
+Agent ETS2 Platform
+    ↓
+Socket.IO / API
+    ↓
+Server ETS Platform
+    ↓
+MySQL
+    ↓
+Dashboard / Plataforma Web
 
 ---
 
