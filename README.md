@@ -1,96 +1,178 @@
 # 👋 Olá, eu sou Jonatha de Souza Melo
 
-💻 Profissional de TI com forte experiência em sistemas corporativos, banco de dados e desenvolvimento backend, atuando diretamente em ambiente de negócio real.
+💻 Analista de Sistemas e Desenvolvedor Backend com experiência em sistemas corporativos, bancos de dados, Business Intelligence e automação de processos.
+
+Atuo diretamente em ambiente empresarial, desenvolvendo soluções que apoiam operações, análise de dados e tomada de decisão.
 
 ---
 
 ## 🚀 Sobre mim
 
-Sou um profissional com vivência prática em distribuidora, trabalhando com ERP, dados e automações que impactam diretamente a operação da empresa.
+Tenho experiência prática com sistemas corporativos, ERP, bancos de dados, desenvolvimento backend e Business Intelligence.
 
-Tenho foco em resolver problemas reais usando tecnologia — desde banco de dados até APIs e dashboards.
+Atualmente trabalho com administração e suporte ao ERP WinThor, desenvolvimento de aplicações internas, integrações, consultas SQL, dashboards e automações voltadas às necessidades reais do negócio.
+
+Meu objetivo é utilizar tecnologia para transformar problemas operacionais em soluções eficientes, integradas e orientadas a dados.
 
 ---
 
-## 🧠 Especializações
+## 🧠 Áreas de atuação
 
-* 🔧 Gestão e suporte ao ERP Winthor
-* 🗄️ Banco de dados: Oracle e SQL Server
-* 📊 Business Intelligence: Power BI e TARGIT
-* ⚙️ Desenvolvimento Backend: Node.js + Express
-* 📈 Modelagem de dados e Data Warehouse
-* 🔄 Integrações e automações de processos
+- 🔧 Análise e desenvolvimento de sistemas
+- ⚙️ Desenvolvimento Backend com Node.js e Express
+- 🔌 Desenvolvimento e integração de APIs REST
+- 🗄️ Bancos de dados Oracle, MySQL e SQL Server
+- 📊 Business Intelligence com Power BI e TARGIT
+- 📈 Data Warehouse e tratamento de dados
+- 🔄 Automação e integração de processos
+- 🏢 ERP WinThor e sistemas corporativos
 
 ---
 
 ## 🛠️ Tecnologias e Ferramentas
 
 <div style="display: inline_block">
-  <img align="center" alt="Node" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="JS" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
-  <img align="center" alt="SQL Server" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg">
-  <img align="center" alt="Oracle" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg">
-  <img align="center" alt="Git" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+
+<img align="center" alt="Node.js" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+
+<img align="center" alt="JavaScript" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+
+<img align="center" alt="MySQL" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
+
+<img align="center" alt="SQL Server" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg">
+
+<img align="center" alt="Oracle" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg">
+
+<img align="center" alt="Git" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+
+<img align="center" alt="GitHub" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
+
 </div>
 
----
+<br>
 
-## 📌 Projetos em destaque
+**Backend:** Node.js • Express • JavaScript • APIs REST
 
-🔹 **Sistema de autenticação com controle de permissões**
-Aplicação completa com Node.js, login, autenticação e controle de acesso por usuário.
+**Banco de Dados:** Oracle • MySQL • SQL Server • SQL
 
-🔹 **APIs para integração de dados corporativos**
-Criação de endpoints para consumo de dados e automação de processos internos.
+**Dados & BI:** Power BI • TARGIT • Data Warehouse
 
-🔹 **Dashboards e relatórios com BI**
-Desenvolvimento de indicadores estratégicos utilizando Power BI e TARGIT.
+**Ferramentas:** Git • GitHub • ERP WinThor
 
 ---
 
-## 📊 Estatísticas
+# 📌 Projetos em destaque
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jonmelo28\&show_icons=true\&theme=tokyonight)
+## 🚛 ETS2 / ATS Telemetry Platform
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jonmelo28\&layout=compact\&theme=tokyonight)
+Plataforma desenvolvida para captura e processamento de telemetria do Euro Truck Simulator 2 e American Truck Simulator.
 
----
+O projeto utiliza um agente responsável pela leitura dos dados do jogo e comunicação com uma plataforma web para acompanhamento das viagens.
 
-## 💼 Experiência
+**Tecnologias:**
+Node.js • JavaScript • Socket.IO • APIs • MySQL
 
-🏢 Atuação em ambiente corporativo com foco em:
-
-* Gestão de sistemas ERP
-* Suporte a usuários e setores estratégicos
-* Análise e otimização de dados
-* Desenvolvimento de soluções internas
+🔗 [Ver projeto](https://github.com/jonmelo28/agent_ets2_platform)
 
 ---
 
-## 🎯 Objetivo
+## 📦 Sistema de Agendamento de Descarga
 
-Buscando oportunidades **remotas** como:
+Sistema desenvolvido para gerenciamento de agendamentos de descarga, utilizando backend em Node.js e banco de dados MySQL.
 
-* Desenvolvedor Backend (Node.js)
-* Analista de Dados / BI
-* Desenvolvedor de soluções corporativas
+Também possui integração com Telegram para notificações e automação de processos.
 
-Com foco em gerar valor real para o negócio através da tecnologia.
+**Tecnologias:**
+Node.js • Express • MySQL • Telegram Bot
 
----
-
-## 📫 Contato
-
-* 💼 LinkedIn: https://www.linkedin.com/in/jonatha-melo
-* 📧 Email: jonmelo28@gmail.com
+🔗 [Ver projeto](https://github.com/jonmelo28/agendamento_descarga)
 
 ---
 
-## ⚡ Diferencial
+## 🤖 Bot Telegram Corporativo
 
-Experiência prática em ambiente empresarial, entendendo não só o código, mas o impacto direto das soluções no negócio.
+Bot integrado a bancos de dados MySQL e Oracle para realização de consultas e automação de tarefas.
+
+**Tecnologias:**
+Node.js • JavaScript • MySQL • Oracle • Telegram API
+
+🔗 [Ver projeto](https://github.com/jonmelo28/bot_telegram)
 
 ---
 
-⭐ Se curtir algum projeto, não esqueça de dar uma estrela!
+## 📊 Sistema de Acompanhamento de Vendas
 
+Aplicação desenvolvida para acompanhamento de vendas por equipe, permitindo analisar resultados do mês e do dia atual.
+
+O sistema foi criado para facilitar o acompanhamento de indicadores comerciais e desempenho das equipes.
+
+**Tecnologias:**
+JavaScript • Banco de Dados • Dashboards
+
+🔗 [Ver projeto](https://github.com/jonmelo28/vendas-equipe)
+
+---
+
+## 🧾 Gerador de Recibos via Excel
+
+Aplicação para geração automatizada de recibos utilizando informações importadas de planilhas Excel.
+
+O objetivo é reduzir processos manuais e agilizar a geração de documentos.
+
+🔗 [Ver projeto](https://github.com/jonmelo28/excel-receipt-generator)
+
+---
+
+# 📊 Estatísticas GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jonmelo28&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jonmelo28&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+# 💼 Experiência
+
+Atuação em ambiente corporativo envolvendo:
+
+- Administração e suporte de sistemas corporativos
+- ERP WinThor
+- Desenvolvimento de aplicações internas
+- Desenvolvimento Backend
+- Integração entre sistemas
+- Consultas e manipulação de dados
+- Oracle, MySQL e SQL Server
+- Power BI e TARGIT
+- Data Warehouse
+- Automação de processos
+- Suporte aos usuários e áreas de negócio
+
+---
+
+# 🎯 Objetivo profissional
+
+Busco oportunidades nas áreas de:
+
+- Analista de Sistemas
+- Desenvolvedor Backend Node.js
+- Desenvolvedor de Software
+- Analista de Dados
+- Business Intelligence
+
+Tenho interesse principalmente em oportunidades **remotas**, trabalhando no desenvolvimento de sistemas, integrações, dados e soluções corporativas.
+
+---
+
+# 📫 Contato
+
+💼 [LinkedIn](https://www.linkedin.com/in/jonatha-melo)
+
+📧 **Email:** jonmelo28@gmail.com
+
+🌎 **Brasil**
+
+---
+
+### 💡 Tecnologia aplicada a problemas reais de negócio.
+
+Desenvolvimento • Sistemas • Backend • Dados • Business Intelligence
